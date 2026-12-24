@@ -188,6 +188,12 @@ omp --model strix/qwen4-35b-a3b
 
 ---
 
+## Benchmark addendum
+
+See [Strix Halo measurements, December 2026](docs/strix-halo-benchmark-addendum.md) for a near-128K recall run, per-request timings, and a coding-agent task with the original fixture, resulting patch, and independent checks.
+
+---
+
 ## License
 
 [MIT](LICENSE)
